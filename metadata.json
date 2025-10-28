@@ -1,0 +1,5 @@
+{
+  "name": "HVAC Insulation Quote Generator",
+  "description": "An AI-powered application for HVAC mechanical insulation estimation. It analyzes project specifications, calculates materials and labor based on Distribution International pricing, and generates professional quotes.",
+  "requestFramePermissions": []
+}
